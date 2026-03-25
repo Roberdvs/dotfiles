@@ -1,0 +1,21 @@
+[user]
+	email = 15369573+Roberdvs@users.noreply.github.com
+	name = Roberto Devesa Fernández
+	signingKey = DF770B158A30AE2A28AC892B7ADE24D110ED759B
+[gpg]
+	format = openpgp
+	program = /opt/homebrew/bin/gpg
+[gpg "ssh"]
+	program = ssh-keygen
+[commit]
+	gpgSign = true
+[pull]
+	rebase = true
+[push]
+	autoSetupRemote = true
+[credential "https://github.com"]
+	helper = 
+	helper = !/opt/homebrew/bin/gh auth git-credential
+[credential "https://gist.github.com"]
+	helper = 
+	helper = !/opt/homebrew/bin/gh auth git-credential
